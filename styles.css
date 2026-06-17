@@ -1,0 +1,239 @@
+body {
+    margin: 0;
+    box-sizing: border-box;
+    min-height:90vh;
+    display: grid;
+    place-items: center; 
+    background-image:url('.jpg');
+    background-repeat:no-repeat;
+}
+header{
+    display: flex; 
+    position:fixed;
+    top: 0;
+    align-items: center;      
+    z-index: 100; 
+    width: 100%;   
+    height:50px   ;           
+    background: #0650fa;
+}
+.h2{
+    color:rgb(255, 255, 255);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    margin-left:20px;
+}
+.button{
+    text-decoration: none;
+    margin-right:20px;
+    font-size:13px;
+    padding: 8px 12px;
+    color:white;
+    font-family:tahoma;
+    background-color:rgb(125, 188, 220);
+    border-radius:5px;
+    margin-left: auto;
+     transition:0.3s ease;
+}
+.button:hover{
+    background-color: rgb(61, 159, 225);
+}
+
+.button1{
+ text-decoration: none;
+    font-size:13px;
+    padding: 8px 12px;
+    color:white;
+    font-family:tahoma;
+    background-color:rgb(125, 188, 220);
+    border-radius:5px;
+    transition:0.3s ease;
+}
+.button1:hover{
+    background-color: rgb(61, 159, 225);
+}
+
+    form{
+        background-color: rgb(255, 255, 255);
+        box-shadow:0 0 3px 1px rgb(166, 166, 176);
+        color:black;
+        padding:20px;
+        width:380px;
+        margin:20px;
+        text-align: center;
+        height: auto;
+        border-radius: 10px;
+    }
+    form h2{
+        color:red;
+        text-align: center;
+        font-family:tahoma;
+    }
+    form .label{
+        font-size:1em;
+        font-family:tahoma;
+        font-weight: 600;
+    }
+    form .select{
+        border: none;
+        border:1px solid black;
+        margin-top:15px;
+        width:300px;
+        text-align:center;
+        padding:5px;
+        border-radius:5px;
+    }
+    form .select1{
+        border: none;
+        border:1px solid black;
+        margin-left:10px;
+        margin-top:15px;
+        width:170px;
+        text-align:center;
+        padding:5px;
+        border-radius:5px;
+    }
+
+    form .select2{
+        border: none;
+        border:1px solid black;
+        margin-left:50px;
+        margin-top:15px;
+        width:170px;
+        text-align:center;
+        padding:5px;
+        border-radius:5px;
+    }
+    form .select3{
+        border: none;
+        border:1px solid black;
+        margin-left:8px;
+        margin-top:15px;
+        width:170px;
+        text-align:center;
+        padding:5px;
+        border-radius:5px;
+    }
+    form .select4{
+        width:97%;
+        height:170px;
+        margin-top:10px;
+        border-radius: 5px;
+    }
+    button{
+        background-color: rgb(110, 186, 243);
+        border: none;
+        padding:8px 12px;
+        color:white;
+        cursor: pointer;
+        border-radius:5px;
+    }
+    .myp1{
+        color:rgb(0, 0, 0);
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        text-align: center;
+        font-size:20px;
+        width: 95%;
+        margin-top:70px;
+    
+    }
+    @media(max-width: 768px){
+        form{
+            width:100%;
+             max-width:300px;
+             padding:20px;
+             margin:10px;
+            text-align: center;
+    }
+    select{
+        font-size:15px;
+    }
+    form .select{
+        width:220px;
+        margin-top:15px;
+        padding:3px;
+    
+
+    }
+     form .select1{
+        width:90px;
+        margin-top:15px;
+        padding:3px;
+
+    }
+    form .select2{
+        width:90px;
+        margin-top:15px;
+        padding:3px;
+
+    }
+    form .select3{
+        width:90px;
+        margin-top:15px;
+        padding:3px;
+
+    }
+    form .select4{
+        max-width:95%;
+    }
+    option{
+        font-size:6px;
+    }
+    header{
+    display: flex; 
+    position:fixed;
+    top:0;
+    align-items: center;       
+    width: 100%;   
+    height:40px   ;           
+    background: #0650fa;
+}
+.h2{
+    color:rgb(255, 255, 255);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    margin-left:30px;
+    font-size:20px;
+}
+
+.button{
+    text-decoration: none;
+    margin-right:20px;
+    font-size:13px;
+    padding: 6px 10px;
+    color:white;
+    font-family:tahoma;
+    background-color: rgb(134, 197, 255);
+    border-radius:5px;
+    margin-left: auto;
+}
+.myp1{
+        color:rgb(0, 0, 0);
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-size:15px;
+        margin-top:50px;
+        text-align: justify;
+    }
+.des-wrapper .desrating{
+    list-style: none;
+    font-size:15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+    
+}
+    
+}
+.desrating{
+    list-style: none;
+    font-size:18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+    margin-top: -20px;
+}
+.des-wrapper{
+    position: relative;
+    top:0;
+    margin-top:-30px;
+    text-align: center;
+}
+.des-wrapper h3{
+    color:Red;
+}

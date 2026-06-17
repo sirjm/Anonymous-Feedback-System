@@ -1,0 +1,194 @@
+body {
+    margin: 0;
+    box-sizing: border-box;
+    min-height: 100vh;
+    background-image:url('');
+    background-size:cover;
+    background-position:center;
+    font-family: Tahoma, sans-serif;
+    background-color: #a2dfff;
+}
+
+header {
+    background-color: rgb(42, 5, 255);
+    top: 0;
+    width: 100%;
+    height:50px;
+    display: grid;
+    align-items: center;
+}
+.nav a:hover{
+    background-color:rgb(61, 159, 225);
+}
+nav {
+    position: relative;
+    text-align: end;
+    margin-right: 20px;
+}
+
+a {
+    text-decoration: none;
+    position: static;
+    font-size: 13px;
+    padding: 8px 12px;
+    color: white;
+    font-family: Tahoma;
+    background-color: rgb(125, 188, 220);
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+.h21{
+    position: absolute;
+    margin-left: 20px;
+    color:white;
+}
+.sub .ul{
+    font-size:11px;
+    font-family: tahoma;
+    margin: 10px;
+}
+
+.bot a:hover{
+    background-color: rgb(61, 159, 225);
+}
+.bot a{
+    text-decoration: none;
+    position: static;
+    font-size: 13px;
+    padding: 4px 8px;
+    color: white;
+    font-family: Tahoma;
+    background-color:rgb(125, 188, 220);
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.main-container {
+    width: 100%;
+    display: flex;
+    color:black;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.container {
+    width: 100%;
+    height:280px;
+    max-width: 900px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    overflow-y: auto;
+    overflow-x: auto;
+}
+.div-wrapper{
+padding:20px;
+display: grid;
+justify-content: center;
+background-color: rgb(255, 255, 255)   ;
+}
+.main-container1{
+    width:100%;
+    height:auto;
+    gap:10px;
+    display:flex;
+    justify-content: center;
+}
+.h1{
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:#0e69ff;
+     text-shadow: 
+    -1px 1px 0 rgb(255, 254, 254),
+     1px 1px 0 rgb(255, 255, 255),
+    -1px  1px 0 rgb(255, 255, 255),
+     1px  1px 0 rgb(255, 255, 255);
+}
+.main-container1 .sub{
+    width:307.5px;
+    height: 80px;
+    margin-top:10px;
+     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    background-color:white;
+    color: rgb(18, 17, 46);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size:12px;
+     min-width: 700px;
+    text-align: center;
+}
+.table td {
+    word-wrap: break-word;  
+    white-space: normal;     
+    max-width: 250px;         
+}
+
+
+.table th, .table td {
+     
+    padding:10px 5px;
+    border: 1px solid #acacc4;
+   
+}
+
+.table th {
+    background-color: rgb(25, 90, 232);
+    position:sticky;
+    top:0;
+    color: white;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.sub {
+  display: flex;
+  flex-direction: column;
+  justify-content:center; 
+}
+.serv{
+    position: relative;
+    margin-top: -10px;
+    width: 0;
+}
+
+
+.sub p {
+  margin: 0px 0;        
+  font-size: 12px;
+  font-family: tahoma;
+  text-align: start;
+  margin-left: 10px;
+
+}   
+@media(max-width: 768px){
+
+    .h1{
+        font-size: 20px;
+    }
+   .container {
+    height: 150px !important;
+    overflow-y: scroll !important;
+     overflow-x: scroll !important;
+  }
+  .table {
+    min-width: 700px;  
+  }
+  .main-container1 .sub{
+    width: 100%;
+    display: grid;
+    height:auto;
+    background-color: white;
+}
+.sub p {      
+  font-size:12px;
+  margin: 5px;
+  font-family: tahoma;
+
+}  
+.h21{
+   font-size: 20px;
+}
+
+}
